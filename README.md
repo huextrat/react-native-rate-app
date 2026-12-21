@@ -45,6 +45,10 @@ npm install react-native-rate-app
 - **v2:** New Architecture only. No legacy architecture support.
 - **v1.x and below:** **No longer maintained.** Most v1 versions are not compatible with recent React Native versions.
 
+### iOS: CocoaPods or Swift Package Manager
+
+The library ships both a podspec and a `Package.swift`, so it works with CocoaPods and with React Native's Swift Package Manager integration (`npx react-native spm`, React Native 0.87+). With SwiftPM, no extra step is needed: the autolinker picks the package up on its own.
+
 ## Expo
 
 For Expo projects, you can use the Expo plugin in `app.json`
@@ -59,16 +63,7 @@ For Expo projects, you can use the Expo plugin in `app.json`
 
 ### iOS Setup
 
-To use the in-app review functionality on iOS, you need to add the `StoreKit` framework to your project and update your `Info.plist` file.
-
-#### Adding the StoreKit Framework
-
-1. Open your project in Xcode.
-2. Select your project in the Project Navigator.
-3. Select your app target.
-4. Go to the "Build Phases" tab.
-5. Expand the "Link Binary With Libraries" section.
-6. Click the "+" button and add `StoreKit.framework`.
+To use the in-app review functionality on iOS, you need to update your `Info.plist` file. The `StoreKit` framework is linked automatically, by both CocoaPods and Swift Package Manager.
 
 #### Updating Info.plist
 

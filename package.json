@@ -20,6 +20,7 @@
     "ios",
     "cpp",
     "*.podspec",
+    "Package.swift",
     "!ios/build",
     "!android/build",
     "!android/gradle",
@@ -123,6 +124,9 @@
         }
       ]
     ]
+  },
+  "swiftpmConfig": {
+    "name": "RateApp"
   },
   "codegenConfig": {
     "name": "RateAppSpec",
