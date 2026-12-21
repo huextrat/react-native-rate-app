@@ -1,19 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:best-practices", ":automergeStableNonMajor"],
-  "enabledManagers": ["npm", "github-actions", "nvm"],
-  "packageRules": [
-    {
-      "description": "Group React Native ecosystem updates for manual review",
-      "groupName": "React Native ecosystem",
-      "matchPackageNames": [
-        "react",
-        "react-native",
-        "@types/react",
-        "@react-native/**",
-        "@react-native-community/**"
-      ],
-      "automerge": false
-    }
-  ]
+  "extends": ["github>huextrat/renovate-config", "github>huextrat/renovate-config:react-native-lib"]
 }
