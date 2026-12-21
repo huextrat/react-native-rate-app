@@ -1,5 +1,11 @@
 # Changelog
 
+# [2.2.0](https://github.com/huextrat/react-native-rate-app/compare/v2.1.3...v2.2.0) (2026-12-21)
+
+### Features
+
+* **ios:** support Swift Package Manager ([#632](https://github.com/huextrat/react-native-rate-app/issues/632)) ([58729fd](https://github.com/huextrat/react-native-rate-app/commit/58729fdb4049e478caf457119809f121408994a7)), closes [#631](https://github.com/huextrat/react-native-rate-app/issues/631)
+
 ## [2.1.3](https://github.com/huextrat/react-native-rate-app/compare/v2.1.2...v2.1.3) (2026-09-07)
 
 
