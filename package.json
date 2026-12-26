@@ -89,7 +89,7 @@
     "prettier": "3.10.3",
     "react": "19.3.0",
     "react-native": "0.88.2",
-    "react-native-builder-bob": "0.44.1",
+    "react-native-builder-bob": "0.44.2",
     "semantic-release": "26.0.2",
     "turbo": "2.11.17",
     "typescript": "6.0.3"
